@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "last_scan_utc": "2026-12-08T01:01:13.102092+00:00",
+  "last_scan_utc": "2026-12-15T09:14:01.791617+00:00",
   "competitors": {
     "claudit-sec": {
       "last_seen_guids": [],
-      "etag": "W/\"1ac2453e09c4ad21dfd145a86b6a68c1\"",
+      "etag": "W/\"a24474bc2649ae535804825631be0588\"",
       "modified": null
     },
     "smithery-cli": {
@@ -41,30 +41,11 @@
     },
     "mcp-marketplace-cline": {
       "last_seen_guids": [],
-      "etag": "W/\"2d7c0bd02c8e226de569fc5c141b44a2\"",
+      "etag": "W/\"589433c644054cd520676733cacfd53f\"",
       "modified": null
     },
     "awesome-mcp-servers": {
       "last_seen_guids": [
-        "tag:github.com,2008:Grit::Commit/b5be3aafcb3dd47285d48641b958ffee1fed745d",
-        "tag:github.com,2008:Grit::Commit/5cb3785cdec76144371a2dee094f102bbb483783",
-        "tag:github.com,2008:Grit::Commit/ef5835bb766e61f6e6183848eabfd1ee7789782a",
-        "tag:github.com,2008:Grit::Commit/1c25bd3d378b895ab542b5124b74f6259f507a95",
-        "tag:github.com,2008:Grit::Commit/5916c3af03b31588e894428921a3f1a2ec8f3a28",
-        "tag:github.com,2008:Grit::Commit/c19a0249b3320f2ef94b3b05b7886a00e3f40a06",
-        "tag:github.com,2008:Grit::Commit/02d3f688f63b06bfa90ef9789292c8005ef20590",
-        "tag:github.com,2008:Grit::Commit/d39b854598d1eaa8bd9cfca1b2fabd6d3127c1a4",
-        "tag:github.com,2008:Grit::Commit/b212fc2fd1dc560a4a3598481b37dcd2abd34753",
-        "tag:github.com,2008:Grit::Commit/e6c7c6f15d51e08af2d2823536cb06d6434d7fc9",
-        "tag:github.com,2008:Grit::Commit/75e19db85e1d99a497d0e16a79063a549766bc02",
-        "tag:github.com,2008:Grit::Commit/139ba14bfe4908c5a1d4dc0edf89064eb2c5a835",
-        "tag:github.com,2008:Grit::Commit/a3364fd6db7ad4a4f16318e011b9eb832db9c32d",
-        "tag:github.com,2008:Grit::Commit/5fe8376a8eac6113e140b4dc2ba48bc780d6ade0",
-        "tag:github.com,2008:Grit::Commit/72c6b565687c4da5c94f0935188338fb8a95ce0d",
-        "tag:github.com,2008:Grit::Commit/e466ef8fce2e4444b97d8104ab561cf6ea99739f",
-        "tag:github.com,2008:Grit::Commit/547444f90b30398768764300211ceccf8205b209",
-        "tag:github.com,2008:Grit::Commit/4a8b32965ab59eb922af138967c79699d0f61f63",
-        "tag:github.com,2008:Grit::Commit/8f23caeec96916cd305e161ca2df8c699e355044",
         "tag:github.com,2008:Grit::Commit/b5db0b1a518461d5ae36ff60f9f05ced60864160",
         "tag:github.com,2008:Grit::Commit/be3b7a615e3176410ce9721a6839f5452bce58bd",
         "tag:github.com,2008:Grit::Commit/50027118472506fc85d4786c4d6686cb56715d51",
@@ -245,9 +226,28 @@
         "tag:github.com,2008:Grit::Commit/8eec57c4b5753085510a4d0fff2dc4a1a51dd965",
         "tag:github.com,2008:Grit::Commit/2bdf7b0de51e3a36950f921866d4b2087a1f9fc6",
         "tag:github.com,2008:Grit::Commit/b492a9fa2e5cfc126a214bbc4050f274d3fa9d5e",
-        "tag:github.com,2008:Grit::Commit/8f3f6d15ac8d75e595da3bc5340fdc80b75a406d"
+        "tag:github.com,2008:Grit::Commit/8f3f6d15ac8d75e595da3bc5340fdc80b75a406d",
+        "tag:github.com,2008:Grit::Commit/cd8c6baad6e60110c1aac4a5ae63d95243a18eb6",
+        "tag:github.com,2008:Grit::Commit/413ab34b9c69e2b8bf549707c82b0c228f014466",
+        "tag:github.com,2008:Grit::Commit/3fa8c2a8c324d31644b4e1143626894fe60b0089",
+        "tag:github.com,2008:Grit::Commit/c6a02b5c03720217b27b6cc1526fd30c1eb7497f",
+        "tag:github.com,2008:Grit::Commit/ce1b4e34942d26206a36bcf7d056459be8dae303",
+        "tag:github.com,2008:Grit::Commit/e1b4fd351d45bbcc650619fc9ff811a797a034fe",
+        "tag:github.com,2008:Grit::Commit/a0780756d0a7cd81c1b690cc1ed68f642b99498e",
+        "tag:github.com,2008:Grit::Commit/d0271aac34931b10ce8c839f3fefbd74e09b9f11",
+        "tag:github.com,2008:Grit::Commit/85aa8f4b0b86892187998ea705d202d3a5506534",
+        "tag:github.com,2008:Grit::Commit/f4bde9c689032d677b600f3c1dcf5d32f2c12ac6",
+        "tag:github.com,2008:Grit::Commit/1379df8e73ef1bd94933f312819938cb80890d54",
+        "tag:github.com,2008:Grit::Commit/e590f7e39a0fab4d0704411386b0580093091416",
+        "tag:github.com,2008:Grit::Commit/d38db22ec5e737735506f5b53e398bf3eb1677be",
+        "tag:github.com,2008:Grit::Commit/f3b8769d035ee0e29d8340dfd636a00bfe96c25f",
+        "tag:github.com,2008:Grit::Commit/de3117a61f998c5eaa699442024a0ee127ff93bf",
+        "tag:github.com,2008:Grit::Commit/4dd25aef94c6103f49b8e093ccc4b14874216f17",
+        "tag:github.com,2008:Grit::Commit/8c7360b56021f7529e40e60f36e83318199fad01",
+        "tag:github.com,2008:Grit::Commit/c2594621fe84e5798ed468b2157f52e2e0dcfa4c",
+        "tag:github.com,2008:Grit::Commit/5d167feee3979af2ff067506e8606ac1917c0712"
       ],
-      "etag": "\"ceff6d9e9d27a5e834240e6f864bb76b\"",
+      "etag": "\"fa0a6e4a37b5c01dad551b133d57601b\"",
       "modified": null
     }
   },
